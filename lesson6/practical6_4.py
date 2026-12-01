@@ -51,3 +51,5 @@ print(f"После сортирования: {colors}")
 print("\nФинальный список:")
 for i in range(len(colors)):
     print(f"{i + 1}. {colors[i]}")
+
+##
