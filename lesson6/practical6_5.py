@@ -51,7 +51,7 @@ for card in bad_passwords:
         continue
 
     # 8 звёздочек (16 - 4 - 4 = 8)
-    masked = card[:4] + "********" + card[-4:]
+    masked = card[:4] + "*" * 8 + card[-4:]
     hidden_passwords.append(masked)
 
 print(hidden_passwords)
