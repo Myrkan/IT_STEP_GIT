@@ -144,10 +144,11 @@ while True:
 
         if len(found_indexes) == 0:
             print("Студент не найден")
-        else:
-            grade = int(input("Введите оценку: "))
-            grades[found_indexes[0]].append(grade)
-            print("Оценку добавлено")
+            continue
+
+        grade = int(input("Введите оценку: "))
+        grades[found_indexes[0]].append(grade)
+        print("Оценку добавлено")
 
     # 5 Средний балл
     elif choice == "5":
