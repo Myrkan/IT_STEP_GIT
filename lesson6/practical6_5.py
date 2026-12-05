@@ -109,12 +109,13 @@ while True:
     elif choice == "2":
         if len(first_names) == 0:
             print("Список студентов пуст")
-        else:
-            for i in range(len(first_names)):
-                print(
-                    f"{surnames[i]} {first_names[i]}, {ages[i]} лет,"
-                    f"{specialties[i]}, оценки: {grades[i]}"
-                )
+            continue
+
+        for i in range(len(first_names)):
+            print(
+                f"{surnames[i]} {first_names[i]}, {ages[i]} лет,"
+                f"{specialties[i]}, оценки: {grades[i]}"
+            )
 
     # 3 Найти по фамилии
     elif choice == "3":
