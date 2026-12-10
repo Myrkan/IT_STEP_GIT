@@ -11,7 +11,7 @@
 # Можете скористатись прикладом
 
 
-def show_list(items, heading):
+def show_list(items: list, heading: str):
     if len(items) == 0:
         print("Список пустой")
         return
@@ -36,25 +36,25 @@ show_list(products, "Содержимое корзины")
 # Виправіть помилку в коді
 
 
-def find_names(names, letter):
-    correct_names = []
-
-    for name in range(len(names)):
-        # if name[1] = letter:
-        correct_names.append(letter)
-
-    return names
-
-
-names = ["Анна", "Андрій", "Олег", "Олександр", "Марія", "Артем"]
-filtered_names = find_names("а", names)
-
-print(filtered_names)
+# def find_names(names, letter):
+#     correct_names = []
+#
+#     for name in range(len(names)):
+#         if name[1] = letter:
+#         correct_names.append(letter)
+#
+#     return names
+#
+#
+# names = ["Анна", "Андрій", "Олег", "Олександр", "Марія", "Артем"]
+# filtered_names = find_names("а", names)
+#
+# print(filtered_names)
 
 # вот исправленный код
 
 
-def find_names(names, letter):
+def find_names(names: list, letter: str) -> list:
     correct_names = []
     letter = letter.lower()
 
@@ -71,3 +71,24 @@ names = ["Анна", "Андрій", "Олег", "Олександр", "Марі
 filtered_names = find_names(names, "а")
 
 print(filtered_names)
+
+# Завдання 3
+# Напишіть функцію яка видаляє певний елемент зі
+# списку.
+# Параметри:
+# ● list – список елементів
+# ● str – елемент для видалення
+# Функція нічого не повертає, список повинен
+# змінитися за межами функції
+
+
+def remove_item(items: list, target: str) -> None:
+    if target in items:
+        items.remove(target)
+
+
+products = ["Молоко", "Хлеб", "Яйца", "Сыр"]
+
+remove_item(products, "Яйца")
+
+print(products)
